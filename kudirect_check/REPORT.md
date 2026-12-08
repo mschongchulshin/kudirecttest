@@ -54,3 +54,40 @@
 ## 파일
 - `scripts/`: quickstart.py, geo_cold.py (GEO 분석 전체), order_check.py, order_geo_detail.py, divtime_check.py, nneeded.py
 - `geo_results/`: 조직별 call 표, 효과 수정 call 표, CBF와 COR 순서 검정 결과, 실행 로그
+
+---
+
+# 0.9.9 재검증 (2026-12-08)
+
+v0.9.9 태그는 master HEAD 9fd0ec0과 같습니다. 0.9.7 대비 코드 변경은 `layerorder.py`의 순서 점추정 하나입니다.
+threshold 점추정은 draw와 같은 규칙으로 바뀌었습니다(0.9.8). penalty 점추정은 draw가 뽑히는 적합 계열(`centre`)에서 계산하도록 바뀌었습니다(0.9.9).
+
+| 확인 항목 | 0.9.9 결과 |
+|---|---|
+| 설치 (A: Py3.13/pandas 3.1.2, B: 고정 Py3.12/pandas 2.3.3) | 둘 다 성공, `kudirect 0.9.9` |
+| Quick start, CLI `first`/`second` | 0.9.7과 바이트 단위로 같음 (A, B 모두) |
+| pytest A / B | 513 통과, 8 스킵, 0 실패 (0.9.8에서 추가된 테스트 2개 포함) |
+| 튜토리얼 노트북 (Colab처럼 단독 실행, 태그 URL 사용) | 276/276 일치, 순서 검정 시트 말고는 0.9.7과 같음 |
+| 태그의 데이터 zip, 기대값 TSV | 레포 사본과 바이트 단위로 같음 |
+| GEO `test_intervention` / `test_second_intervention` | 0.9.7과 바이트 단위로 같음, 음성대조 divergence 0 |
+
+## 순서 검정: 점추정이 자기 구간 밖에 있는 경우 (검정된 쌍 기준)
+
+| 데이터 | draw_rule | 0.9.7 | 0.9.8 | 0.9.9 |
+|---|---|---|---|---|
+| GEO shoot, CBF·ZAT → COR 16쌍 | threshold | 12 | 0 | 0 |
+| GEO shoot 16쌍 | penalty | 4 | 4 | 0 |
+| GEO root 16쌍 | penalty | 미측정 | 4 | 0 |
+| 간격 불균등 시뮬레이션 60쌍 | threshold | 미측정 | 0 | 0 |
+| 간격 불균등 시뮬레이션 60쌍 | penalty | 미측정 | 26 | 0 |
+| 인플루엔자 WT / IFNAR_KO / receptor | threshold | 447 / 525 / 112 | 3 / 0 / 0 | 3 / 0 / 0 |
+
+- 0.9.7 GEO shoot 16쌍 가운데 3쌍(CBF1/2/3→COR47)은 추정이 0 이하인데 호출은 `B later`였습니다. 0.9.8부터는 0쌍입니다.
+- 호출, P, q, 구간은 세 버전 모두 같습니다.
+- 인플루엔자의 유의한 쌍(77 / 9 / 2)은 점추정도 세 버전이 같습니다.
+- 인플루엔자 WT에 구간 밖으로 남은 3쌍은 같은 규칙 안에서 붓스트랩 5–95% 바깥에 놓인 경우입니다.
+
+## 남은 작은 점
+- 문턱을 넘지 못해 점추정이 NaN인 검정된 쌍(인플루엔자 336 / 371 / 300)에는 `layer_order_reason`이 비어 있습니다.
+- penalty 점추정이 구간 안에 있는지 확인하는 테스트는 아직 없습니다.
+  0.9.8의 테스트는 사용한 penalty 값과 threshold 경로만 확인합니다.
