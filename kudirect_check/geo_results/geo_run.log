@@ -1,0 +1,105 @@
+raw: (22746, 60) treatments: {'Control': 36, 'Cold': 24}
+shared hours: [0.5, 1.0, 3.0, 6.0, 12.0, 24.0]
+hour              0.5   1.0   3.0   6.0   12.0  24.0
+tissue treatment                                    
+Roots  Cold          2     2     2     2     2     2
+       Control       2     2     2     2     2     2
+Shoots Cold          2     2     2     2     2     2
+       Control       2     2     2     2     2     2
+array medians (log2): {'min': 4.9, '50%': 5.305, 'max': 5.58}
+probes kept: 13819 of 22746
+marker probes: {'CBF1': '254074_at', 'CBF2': '254075_at', 'CBF3': '254066_at', 'ZAT12': '247655_at', 'ZAT10': '261648_at', 'COR15A': '263497_at', 'COR15B': '263495_at', 'RD29A': '248337_at', 'KIN1': '246481_s_at', 'COR47': '259570_at', 'ERD10': '259516_at', 'GolS3': '264511_at'}
+
+===== Shoots: 13819 probes, 40.0s, invalid calls: 0, warnings: []
+  divergence_call {'divergence': 8532, 'not significant': 5287}
+  difference_time_call {'difference at ...': 8532, 'not tested': 3606, 'not significant at every t': 1681}
+  pre_existing_call {'not significant': 13588, 'pre-existing': 231}
+  divergence_time_call {'not significant': 9984, 'not tested': 3606, 'at or before 0.5': 229}
+  onset_time_call {'not significant': 7085, 'not tested': 6710, 'began in ...': 24}
+  onset_divergence_order_call {'not tested': 7294, 'not significant': 6137, 'same sampling interval': 178, 'divergence first': 118, 'onset first': 92}
+  difference_persistence_call {'divergence not significant': 5287, 'difference persistent': 4881, 'undetermined': 3606, 'difference transient': 45}
+  response_persistence_call {'onset not significant': 6710, 'undetermined': 3908, 'response sustained': 3199, 'response back to baseline': 2}
+  markers (Shoots):
+                   divergence_call                difference_time_call pre_existing_call divergence_time_call    onset_time_call difference_persistence_call  divergence_change_point  half_peak_time  max_abs_difference  difference_direction
+CBF1 (254074_at)        divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant      not significant  began in (0.5, 1]       difference persistent                      0.5             1.0                8.79                   1.0
+CBF2 (254075_at)        divergence       difference at 1, 3, 6, 12, 24   not significant      not significant  began in (0.5, 1]       difference persistent                      1.0             1.0                8.86                   1.0
+CBF3 (254066_at)        divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant      not significant  began in (0.5, 1]       difference persistent                      0.5             1.0                7.19                   1.0
+ZAT12 (247655_at)       divergence          difference at 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      1.0             1.0                6.10                   1.0
+ZAT10 (261648_at)       divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      0.5             1.0                6.88                   1.0
+COR15A (263497_at)      divergence             difference at 6, 12, 24   not significant      not significant    not significant       difference persistent                      3.0            12.0                6.40                   1.0
+COR15B (263495_at)      divergence                difference at 12, 24   not significant      not significant    not significant       difference persistent                      3.0            24.0                7.32                   1.0
+RD29A (248337_at)       divergence          difference at 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      3.0            12.0                6.94                   1.0
+KIN1 (246481_s_at)      divergence             difference at 3, 12, 24   not significant      not significant    not significant       difference persistent                      0.5            24.0                5.35                   1.0
+COR47 (259570_at)       divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      0.5            12.0                5.45                   1.0
+ERD10 (259516_at)       divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant     at or before 0.5  began in (0.5, 1]       difference persistent                      0.5             3.0                5.81                   1.0
+GolS3 (264511_at)       divergence          difference at 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      3.0            12.0                8.28                   1.0
+
+===== Roots: 13819 probes, 26.7s, invalid calls: 0, warnings: []
+  divergence_call {'not significant': 7532, 'divergence': 6287}
+  difference_time_call {'difference at ...': 6287, 'not tested': 5695, 'not significant at every t': 1837}
+  pre_existing_call {'not significant': 13819}
+  divergence_time_call {'not significant': 8122, 'not tested': 5695, 'at or before 0.5': 2}
+  onset_time_call {'not tested': 8663, 'not significant': 5153, 'began in ...': 3}
+  onset_divergence_order_call {'not tested': 8906, 'not significant': 4799, 'same sampling interval': 94, 'onset first': 13, 'divergence first': 7}
+  difference_persistence_call {'divergence not significant': 7532, 'difference persistent': 3508, 'undetermined': 2777, 'difference transient': 2}
+  response_persistence_call {'onset not significant': 8663, 'undetermined': 3376, 'response sustained': 1780}
+  markers (Roots):
+                   divergence_call                difference_time_call pre_existing_call divergence_time_call    onset_time_call difference_persistence_call  divergence_change_point  half_peak_time  max_abs_difference  difference_direction
+CBF1 (254074_at)        divergence       difference at 1, 3, 6, 12, 24   not significant      not significant  began in (0.5, 1]       difference persistent                      1.0             3.0                9.43                   1.0
+CBF2 (254075_at)        divergence       difference at 1, 3, 6, 12, 24   not significant      not significant  began in (0.5, 1]       difference persistent                      1.0             3.0                8.63                   1.0
+CBF3 (254066_at)        divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant     at or before 0.5  began in (0.5, 1]       difference persistent                      0.5             3.0                8.36                   1.0
+ZAT12 (247655_at)       divergence          difference at 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      3.0             6.0                3.58                   1.0
+ZAT10 (261648_at)       divergence  difference at 0.5, 1, 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      0.5             1.0                4.51                   1.0
+COR15A (263497_at)      divergence                difference at 12, 24   not significant      not significant    not significant       difference persistent                      6.0            12.0                8.74                   1.0
+COR15B (263495_at)      divergence             difference at 6, 12, 24   not significant      not significant    not significant       difference persistent                      6.0            12.0                6.71                   1.0
+RD29A (248337_at)       divergence       difference at 1, 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      1.0             6.0                7.44                   1.0
+KIN1 (246481_s_at)      divergence             difference at 6, 12, 24   not significant      not significant    not significant       difference persistent                      6.0             6.0                3.41                   1.0
+COR47 (259570_at)       divergence          difference at 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      3.0            12.0                3.04                   1.0
+ERD10 (259516_at)       divergence          difference at 3, 6, 12, 24   not significant      not significant    not significant       difference persistent                      1.0             6.0                3.38                   1.0
+GolS3 (264511_at)       divergence             difference at 6, 12, 24   not significant      not significant    not significant       difference persistent                      0.5            12.0                6.39                   1.0
+
+===== null check (replicate R1 swapped between groups at every hour)
+  Shoots: divergence 0 of 13819; pre-existing 0
+  Roots: divergence 0 of 13819; pre-existing 0
+
+===== effect modification: (Cold - Control) in Roots vs in Shoots
+  16.2s, invalid calls: 0, warnings: []
+  difference_changed_call {'not significant': 7298, 'difference changed': 6521}
+  changed_difference_time_call {'not tested': 7203, 'changed difference at ...': 6521, 'not significant at every t': 95}
+  peak_time_call {'not tested': 12572, 'not significant': 1078, 'peak later': 94, 'peak earlier': 75}
+  size_changed_call {'not significant': 11733, 'size changed': 2086}
+       difference_changed_call             changed_difference_time_call   peak_time_call size_changed_call
+CBF1        difference changed               changed difference at 1, 6  not significant   not significant
+CBF2        difference changed                  changed difference at 1  not significant   not significant
+CBF3        difference changed               changed difference at 1, 6  not significant   not significant
+ZAT12       difference changed           changed difference at 1, 3, 12       not tested      size changed
+ZAT10       difference changed                  changed difference at 3  not significant      size changed
+COR15A         not significant                               not tested       not tested      size changed
+COR15B      difference changed              changed difference at 6, 12       not tested   not significant
+RD29A       difference changed           changed difference at 1, 6, 12       not tested      size changed
+KIN1        difference changed       changed difference at 3, 6, 12, 24       not tested   not significant
+COR47       difference changed       changed difference at 1, 6, 12, 24       not tested      size changed
+ERD10       difference changed  changed difference at 0.5, 1, 3, 12, 24       not tested      size changed
+GolS3       difference changed                 changed difference at 24       not tested      size changed
+
+===== order between features (A = CBF/ZAT regulators, B = COR targets), shoots
+  0.4s, invalid calls: 0, warnings: []
+a_name b_name layer_order_call  b_minus_a  b_minus_a_lo  b_minus_a_hi  layer_order_q layer_order_reason
+  CBF1 COR15A          B later        2.5           2.0           2.0          0.029                   
+  CBF1  RD29A          B later        2.5           2.0           2.0          0.000                   
+  CBF1   KIN1          B later        2.5          11.0          11.0          0.000                   
+  CBF1  COR47          B later        0.0           2.0           2.0          0.000                   
+  CBF2 COR15A          B later        2.0           2.0           2.0          0.029                   
+  CBF2  RD29A          B later        2.0           2.0           2.0          0.000                   
+  CBF2   KIN1          B later        2.0          11.0          11.0          0.000                   
+  CBF2  COR47          B later       -0.5           2.0           2.0          0.000                   
+  CBF3 COR15A          B later        2.5           2.0           2.0          0.029                   
+  CBF3  RD29A          B later        2.5           2.0           2.0          0.000                   
+  CBF3   KIN1          B later        2.5          11.0          11.0          0.000                   
+  CBF3  COR47          B later        0.0           2.0           2.0          0.000                   
+ ZAT12 COR15A  not significant        2.0           0.0           2.0          0.219                   
+ ZAT12  RD29A  not significant        2.0           0.0           2.0          0.219                   
+ ZAT12   KIN1          B later        2.0           9.0          11.0          0.000                   
+ ZAT12  COR47  not significant       -0.5           0.0           2.0          0.219                   
+
+done
